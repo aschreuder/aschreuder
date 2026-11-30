@@ -8,7 +8,7 @@ I help teams run reliable, scalable platforms and automate the manual work aroun
 
 ## 🚀 Featured Projects
 - **[Internal Developer Platform (Backstage)](https://github.com/aschreuder/backstage-dev-platform)**: self-service templates to deploy a production-ready microservice in under 20 minutes
-- **AI-assisted Salesforce change workflow**: n8n, FastAPI and an LLM with RAG, built for auditable, validated CRM change requests
+- **[AI-assisted Salesforce change workflow](https://github.com/aschreuder/crm-change-workflow)**: n8n, FastAPI and an LLM with RAG, built for auditable, validated CRM change requests
 
 ## 🛠️ Key Skills
 - Automation & AI: n8n, AI Agents, LLM Integration, MCP :robot:

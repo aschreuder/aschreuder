@@ -1,17 +1,26 @@
-## Hello World 👋
+## Hi, I'm Arnaud 👋
+### Solutions & Systems Engineer | Automation · AI Workflows · Cloud Infrastructure
 
-I am a Site Reliability Engineer with a strong observability background across multiple stacks, such as Prometheus, ELK, Datadog, Icinga2 and even custom built platforms.
-I am passionate about building and scaling infrastructure using IaC tools such as Terraform, and thoroughly documenting processes.
+I help teams run reliable, scalable platforms and automate the manual work around them.
+10+ years across customer-facing solutions engineering, DevOps and production operations in fintech, e-commerce and enterprise monitoring.
 
-## Key Skills
-- OS: Linux & Windows :penguin:
-- Networking :globe_with_meridians:
-- Iac: Terraform :construction:
-- Configuration Management: Ansible & Puppet :performing_arts:
-- Containers: Docker & Kubernetes :whale:
-- Git :books:
-- Coding: Python :snake:
-- Observability: Icinga2, Nagios, ELK, Prometheus, Datadog :bar_chart:
+📍 Berlin, Germany · 🔗 [LinkedIn](https://linkedin.com/in/arnaud-schreuder/)
+
+## 🚀 Featured Projects
+- **[Internal Developer Platform (Backstage)](https://github.com/aschreuder/backstage-dev-platform)**: self-service templates to deploy a production-ready microservice in under 20 minutes
+- **AI-assisted Salesforce change workflow**: n8n, FastAPI and an LLM with RAG, built for auditable, validated CRM change requests
+
+## 🛠️ Key Skills
+- Automation & AI: n8n, AI Agents, LLM Integration, MCP :robot:
+- APIs & Integrations: REST APIs, FastAPI, Webhooks, Postman :electric_plug:
+- Cloud & IaC: AWS, Azure, Terraform :cloud:
+- Containers & CI/CD: Docker, Kubernetes, GitLab CI/CD :whale:
+- Observability: Datadog, Grafana, ELK, Prometheus :bar_chart:
+- Coding: Python, SQL, Bash :snake:
+
+## 🎯 Currently
+- Building AI-driven automation workflows with n8n
+- Open to Technical Account Manager and Solutions Engineering roles
 
 <!--
 **aschreuder/aschreuder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
